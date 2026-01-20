@@ -1,0 +1,13 @@
+data:
+  sample_rate: 16000
+  n_mfcc: 40
+  batch_size: 16
+  num_workers: 2
+
+training:
+  epochs: 10
+  lr: 1e-4
+  device: cuda
+
+model:
+  hidden_dim: 256
